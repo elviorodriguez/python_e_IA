@@ -1,0 +1,14 @@
+ARTÍCULO
+Starr TN, Greaney AJ, Hilton SK, et al. Deep mutational scanning of SARS-CoV-2 receptor binding domain reveals constraints on folding and ACE2 binding. Cell 182(5):1295-1310.e20 (2020).
+DOI: 10.1016/j.cell.2020.08.012
+PubMed: 32841599
+Preprint: https://doi.org/10.1101/2020.06.17.157982
+
+ORIGEN DE LOS DATOS
+Repositorio de los autores: https://github.com/jbloomlab/SARS-CoV-2-RBD_DMS
+- datos/dms_rbd_efectos.csv  <-  results/dms_view/dms-view_table_RBD.csv
+El archivo se copió sin modificar, solo se les cambió el nombre.
+
+LICENCIA DE LOS DATOS
+BSD 3-Clause License. Copyright (c) 2020, Tyler N. Starr, Allison J. Greaney, and Jesse D. Bloom. All rights reserved.
+Texto completo: https://github.com/jbloomlab/SARS-CoV-2-RBD_DMS/blob/master/LICENSE.md

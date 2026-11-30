@@ -1,0 +1,7 @@
+ARTÍCULO
+Gamble TR, Yoo S, Vajdos FF, von Schwedler UK, Worthylake DK, Wang H, McCutcheon JP, Sundquist WI, Hill CP (1997). Structure of the carboxyl-terminal dimerization domain of the HIV-1 capsid protein. Science 278(5339): 849-853.
+DOI: 10.1126/science.278.5339.849   PMID: 9346481
+
+DATOS
+Estructura cristalográfica PDB 1A8O (dominio C-terminal de la cápside, CA 151-231, resolución 1,70 Å). Se usaron únicamente los registros de coordenadas (ATOM/HETATM); se eliminaron las anotaciones de estructura secundaria y el encabezado.
+Fuente: RCSB PDB, https://www.rcsb.org/structure/1A8O (copia obtenida del repositorio de pruebas de Biopython).

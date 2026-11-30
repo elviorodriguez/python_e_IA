@@ -1,0 +1,6 @@
+ARTÍCULO
+Brooks AN, Yang L, Duff MO, Hansen KD, Park JW, Dudoit S, Brenner SE, Graveley BR (2011). Conservation of an RNA regulatory map between Drosophila and mammals. Genome Research 21(2): 193-202. PMID: 20921232
+
+DATOS
+RNA-seq de células de Drosophila melanogaster con y sin silenciamiento por RNAi del gen pasilla (ps). Lecturas crudas: GEO GSE18508 (GSM461176 a GSM461181). Tabla de conteos por gen (14.599 genes, 7 muestras) distribuida en el paquete de Bioconductor "pasilla" (Huber & Reyes).
+Copia usada: archivo cts.tsv del repositorio https://github.com/unitsa-sangket/bestDEG (se renombró a conteos_genes.tsv; coldata.tsv -> muestras.tsv).

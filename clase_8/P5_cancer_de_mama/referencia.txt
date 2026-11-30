@@ -1,0 +1,7 @@
+ARTÍCULO
+Street WN, Wolberg WH, Mangasarian OL (1993). Nuclear feature extraction for breast tumor diagnosis. IS&T/SPIE 1993 International Symposium on Electronic Imaging: Science and Technology, volume 1905, pp. 861-870, San Jose, CA. (Proceedings of SPIE 1905: 861-870)
+DOI: 10.1117/12.148698
+
+DATOS
+Breast Cancer Wisconsin (Diagnostic) Data Set: 569 aspirados con aguja fina de masas mamarias; 30 características calculadas de imágenes digitalizadas de los núcleos celulares. Autores: W.H. Wolberg, W.N. Street, O.L. Mangasarian (UCI Machine Learning Repository, licencia CC BY 4.0).
+Copia usada: la que distribuye la librería scikit-learn (load_breast_cancer), exportada a CSV con la columna "diagnostico" (maligno/benigno).

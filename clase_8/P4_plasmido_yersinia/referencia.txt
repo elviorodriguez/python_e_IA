@@ -1,0 +1,6 @@
+ARTÍCULO
+Song Y, Tong Z, Wang J, Wang L, Guo Z, Han Y, Zhang J, Pei D, Zhou D, Qin H, Pang X, Han Y, Zhai J, Li M, Cui B, Qi Z, Jin L, Dai R, Chen F, Li S, Ye C, Du Z, Lin W, Wang J, Yu J, Yang H, Wang J, Huang P, Yang R (2004). Complete genome sequence of Yersinia pestis strain 91001, an isolate avirulent to humans. DNA Research 11(3): 179-197. PMID: 15368893
+
+DATOS
+Secuencia del plásmido pPCP1 (9.609 pb) de Yersinia pestis biovar Microtus cepa 91001. Registro GenBank/RefSeq NC_005816.1.
+Fuente: NCBI (https://www.ncbi.nlm.nih.gov/nuccore/NC_005816.1), copia del repositorio de pruebas de Biopython. Se entrega solo la secuencia en FASTA, sin anotación.

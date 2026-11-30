@@ -1,0 +1,21 @@
+P6 - ¿Dónde empieza a copiarse el cromosoma de una bacteria?
+
+DATOS
+Genoma de Escherichia coli B REL606 (cepa ancestral del experimento de evolución
+a largo plazo de Lenski):
+  Jeong H, Barbe V, Lee CH, et al. (2009). Genome sequences of Escherichia coli B
+  strains REL606 and BL21(DE3). Journal of Molecular Biology 394(4): 644-652.
+Archivo GenBank (REL606.gbk) obtenido de:
+  https://github.com/barricklab/LTEE-Ecoli (carpeta reference/)
+
+AFIRMACIÓN 1 (sesgo GC y sesgo acumulado)
+  Lobry JR (1996). Asymmetric substitution patterns in the two DNA strands of
+  bacteria. Molecular Biology and Evolution 13(5): 660-665.
+  Grigoriev A (1998). Analyzing genomes with cumulative skew diagrams.
+  Nucleic Acids Research 26(10): 2286-2290.
+
+AFIRMACIÓN 2 (genes en la hebra adelantada)
+  Rocha EPC, Danchin A (2003). Essentiality, not expressiveness, drives
+  gene-strand bias in bacteria. Nature Genetics 34(4): 377-378.
+  Rocha EPC (2004). The replication-related organization of bacterial genomes.
+  Microbiology 150(6): 1609-1627.
